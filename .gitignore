@@ -1,2 +1,6 @@
 .DS_Store
 node_modules/
+
+# Private client application documents: never commit to this public repo
+new_work/
+new_wrok/
