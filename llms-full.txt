@@ -1,0 +1,118 @@
+# Farzana Reza Shifa
+
+> Sociologist and applied field researcher (SUST Sociology) studying informal micro-economies and economic shocks in Bangladesh; founder of Terracotta Tales, a self-funded pottery venture.
+
+This file holds the text of the public pages on farzana.sch.ac in one place. The short index with links is [llms.txt](https://farzana.sch.ac/llms.txt).
+
+## Profile
+
+Source: https://farzana.sch.ac/
+
+Roles: Sociologist, Field Researcher, Founder & Operator, Digital Creator.
+
+Sociology graduate from SUST working on applied field research: informal micro-economies, seasonal shocks, and how households absorb economic policy in real time. She has also founded and run a small business: pitching investors, negotiating vendors, and managing supply and cash flow to fund her own studies. Comfortable turning scattered field data into a report someone can act on, or a stakeholder interview into a case study.
+
+Highlights: 2 active research programmes; 0.5M+ peak engagement on her digital work.
+
+### Research
+
+Applied sociological research on informal economies and economic shocks, from a single orchard to a national fuel-price hike.
+
+- Lichur Modhu: The Migratory Beekeepers of Panchagarh (field study, 2024 to 2025). Economic ethnography of migratory litchi-honey apiarists: the 20-day bloom cycle, pollination barter agreements with orchard owners, middleman price squeeze, and direct-to-consumer farmgate branding. Full text below.
+- r1_Fuel: Bangladesh's 2026 Fuel Shock (research programme at blankframe.tech, https://www.blankframe.tech/research/r1_Fuel/). The social life of a fuel-price hike: impact analysis, study designs, a news-discourse corpus, and a public audit log.
+
+### Academic path
+
+- 2020 to 2026: BSS in Sociology, GPA 3.35/4.00, SUST, Sylhet
+- 2020: HSC, GPA 5.0, Viqarunnisa Noon
+- 2018: SSC, GPA 4.89, Govt. Model Girls
+
+### The professional suite
+
+Sociology-trained understanding of economic decision-making and reporting discipline, paired with hands-on experience founding and running a small enterprise: the market-linkage instincts that turn capital into a working business.
+
+- People & Reporting: sociology of economic decision-making; stakeholder interviews and needs assessment; fluent Bangla and English reporting; Notion power user (data tracking); dashboard and report building
+- Entrepreneurship & Enterprise: founded and ran a small business; investor pitching and fundraising; vendor negotiation and supply chains; cash-flow and budget management; client acquisition
+- Content & Market Access: audience-building and promotion; high-retention storytelling; Logic Pro, Audacity, Final Cut Pro; OBS broadcast suite; case-study and field documentation
+
+### Experience
+
+- 2024 to 2025, Economic Ethnographer, Panchagarh Honey Study (applied field research, informal agro-enterprise). Field study investigating migratory litchi honey (Lichur Modhu) entrepreneurs in Panchagarh. Documented the 20-day bloom cycle, pollination barter agreements with orchard owners, middleman price squeeze (৳300/kg farmgate vs ৳1,200/kg retail), consumer crystallization misconceptions, and direct-to-consumer farmgate branding.
+- 2020 to present, Digital Creator & Content Strategist (self-employed). Built a genuine following with bike vlogs, productivity hacks, and AI experiments: top post reached 0.5M views, averaging 65K+ across the top 10. Records and mixes audio for indie singers.
+- 2020 to 2021, Freelance Tour Guide (international guests; Dhaka, Sylhet, Cox's Bazar). Guided tourists across the country, managing last-minute changes, cross-cultural questions, and on-ground logistics.
+- 2019 to 2020, Founder, Terracotta Tales (self-funded venture, ৳2.5 lakh BDT revenue). Founded and operated an artisanal terracotta pottery venture generating ৳2.5 lakh in one year to fund university tuition and living costs at SUST. Pitched angel investors, negotiated with master potters across three cities, engineered zero-breakage straw packaging, and maintained transparent Notion dashboards.
+
+### Off the clock
+
+Moto vlogging, cycling, hiking, crochet and DIY, proud cat mom, UI/UX and AI tools. "Tracking life on Notion since 2021."
+
+### In her words
+
+"The most interesting number is never the headline one; it's the one nobody measured because it happened inside a household, not a spreadsheet. That's the gap I keep going back into the field for."
+
+## Field study: Lichur Modhu, The Migratory Beekeepers of Panchagarh
+
+Source: https://farzana.sch.ac/research/panchagarh-honey/
+
+Applied economic ethnography of rural enterprise. Fieldwork by Farzana Reza Shifa on informal micro-economies across Bangladesh, investigating how nomadic producers, rural artisans, and independent entrepreneurs survive market asymmetries, seasonal shocks, and middleman capture.
+
+Key facts from the field site:
+
+- Featured field site: Panchagarh, the northernmost border district and epicenter of the seasonal commercial litchi bloom.
+- Harvest window: 18 to 22 days of floral nectar before flower-drop occurs across the groves.
+- Wholesale vs retail: a 3.8x gap. Beekeepers receive ৳280 to ৳350/kg; urban retail commands ৳1,000 to ৳1,400/kg.
+- Pollination bonus: +25%. Apiaries provide pollination that increases orchard fruit set, without a fee.
+
+Every spring, when hundreds of acres of commercial litchi orchards across Panchagarh burst into flower, an informal army of nomadic apiarists arrives with truckloads of beehive boxes. This is the unheralded micro-economy of unifloral litchi honey (লিচুর মধু).
+
+1. The ecological and agrarian symbiosis. Orchard leasers and beekeepers operate an informal barter pact. The beekeepers place dozens of multi-tier wooden apiary boxes directly under the shady litchi canopy. While worker bees gather nectar from the blossoms, their pollination activity boosts fruit set by 20% to 30%. Neither party charges the other a monetary fee: an unspoken, zero-cash agro-ecological alliance.
+2. The hyper-compressed harvest window. Unlike mustard honey (Shorishar Modhu), which blooms across winter, litchi flowers last barely three weeks. A single prolonged hailstorm or sudden heat wave can scorch the blossoms overnight. Beekeepers work around the clock, uncapping honeycomb frames with hot knives and spinning them in centrifugal extractors inside makeshift field tents.
+3. Middleman monopsony and distress selling. Because beekeepers must quickly migrate their colonies to the Sundarbans or Dinajpur once the bloom ends, they cannot afford heavy drum storage or long-term logistics. Intermediaries from metropolitan processing brands capitalize on this urgency, buying raw honey in 40 kg plastic barrels at distressed prices (৳250 to ৳350/kg) and capturing the vast majority of consumer surplus.
+4. The "A Solid Modhu" micro-retail model. In response to predatory middlemen, local beekeepers like Mahmud have begun piloting on-orchard retail stalls, with banners stating "Own farm 100% pure litchi honey" (এ সলিড মধু). By retailing directly to highway travelers and regional buyers at ৳600/kg, they double their margins while educating consumers on the natural crystallizing properties of raw litchi honey.
+
+Field note: "When raw litchi honey crystallizes into a smooth, creamy texture in winter, urban buyers panic and accuse farmers of adding sugar. That single consumer misunderstanding gives corporate aggregators the excuse to over-heat and pasteurize honey, destroying the very enzymes people pay for." (Field Notes, Panchagarh Orchard Log)
+
+Field media on the page: on-ground apiary inspection footage (participatory observation inside the litchi orchard: inspecting active hive frames, uncapping worker comb, documenting colony health), and a photographic field log of the farm banner, an active honeycomb colony, the canopy apiary array, and interviews with apiarists during the morning extraction window.
+
+Research portfolio on the page:
+
+- Active case study: Lichur Modhu, Migratory Apiaries. The seasonal micro-economics, wholesale margins, and value chain capture of unifloral litchi honey in Panchagarh, North Bengal.
+- Applied micro-enterprise: Terracotta Craft & Potter Settlements. First-hand venture ethnography: direct sourcing from pal para artisans, zero-breakage packaging logistics, and generating ৳2.5L to self-fund university studies.
+- In fieldwork / upcoming: Women's Financial Inclusion & Micro-Retail. Documenting how female micro-entrepreneurs navigate microfinance repayment schedules, emergency liquidity, and household bargaining power. Field log publishing in 2026.
+
+## Venture: Terracotta Tales
+
+Source: https://farzana.sch.ac/terracotta-tales/
+
+Artisan craft, student micro-enterprise. In one year as a sociology undergraduate, Farzana Reza Shifa turned heritage Bengal terracotta pottery into an independent business, generating ৳2.5 lakh BDT (250,000 BDT) in revenue to finance her university tuition and living costs at SUST.
+
+Unit economics:
+
+- 1-year revenue: over ৳2,50,000 BDT, through direct retail and bespoke gift packages.
+- Tuition and living: 100% self-funded university fees, housing, and food at SUST, without student debt.
+- Supply footprint: 3 cities. Sourced from regional master potters; distributed across Dhaka, Sylhet, and Chittagong.
+- Transit safety: under 1% breakage, using straw-cushioned organic packing.
+
+The business journey:
+
+1. The catalyst and vision. Moving from Viqarunnisa Noon in Dhaka to Shahjalal University of Science & Technology (SUST) in Sylhet, Shifa faced the economic reality of funding university life independently. Rather than taking loans or relying on family, she identified an untapped urban market for aesthetic, non-toxic, handmade clayware.
+2. Artisan partnerships. She traveled directly to potter communities (pal para / mrittika shilpi), skipping middlemen, and worked alongside traditional potters to co-design modern silhouettes: ergonomic tea mugs with geometric relief carvings, botanical planter pots with internal moisture balance, and glazed culinary mortar sets.
+3. The fragility equation. Through systematic drop-testing she engineered an all-natural packaging system using compressed rice straw, corrugated pulp, and biodegradable bindings, reaching an under-1% damage rate across hundreds of shipments.
+4. Organic digital storytelling. With a phone camera and natural window light she produced calm, honest product videos (morning tea rituals, succulent potting) and built a community of repeat buyers without paid ad spend.
+5. Notion-powered operations. Every transaction, vendor lead time, profit margin, and customer address was logged in a custom Notion database, giving angel backers and collaborators full transparency into cash flows and unit-level margins.
+6. Self-funded graduation. Terracotta Tales grossed over ৳2.5 lakh BDT in its first 12 months, which paid for semester tuition, books, rent, and daily living, and gave her first-hand operational experience.
+
+In her words: "Raising money is one problem. Turning that money into a business that actually survives is a bigger one. I've solved both for myself, and I want to help other entrepreneurs solve the second."
+
+Pieces shown on the page include a hand-carved terracotta cup and saucer (৳250/set), a gilded botanical planter, a culinary mortar and pestle, a floral cutout clay lamp, a Bengal heritage wall plate, and a "Mayer Doa" rickshaw-art ceramic.
+
+Her experience building Terracotta Tales, from seed fundraising and artisan negotiations to packaging and social media growth, informs her current work in entrepreneurship development, market linkages, and digital business infrastructure.
+
+## Contact
+
+- Email: farzanarezashifa@gmail.com
+- Location: Sylhet / Dhaka, Bangladesh
+- CV (PDF): https://farzana.sch.ac/data/Shifa_cv_BRAC_EDU.pdf
+- Business card: https://farzana.sch.ac/card.html
+- Business profile: https://www.blankframe.tech/shifa/
+- Notion portfolio: https://shifa-workspace.notion.site/
