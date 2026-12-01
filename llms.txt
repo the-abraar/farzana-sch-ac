@@ -10,7 +10,7 @@ Farzana Reza Shifa is a sociology graduate from Shahjalal University of Science 
 - [Research](https://farzana.sch.ac/research/): hub for her field work and applied research
 - [Terracotta Tales](https://farzana.sch.ac/terracotta-tales/): showcase of her artisanal terracotta pottery venture
 - [Business card](https://farzana.sch.ac/card.html): digital business card
-- [CV (PDF)](https://farzana.sch.ac/data/Shifa_cv_BRAC_EDU.pdf): downloadable CV
+- [CV (PDF)](https://farzana.sch.ac/data/Farzana_Reza_Shifa_CV.pdf): downloadable CV
 - [Full text](https://farzana.sch.ac/llms-full.txt): the profile, the Panchagarh field study and the Terracotta Tales story as plain text
 
 ## Research
@@ -28,7 +28,7 @@ Farzana Reza Shifa is a sociology graduate from Shahjalal University of Science 
 
 ## Education
 
-- SUST, Sylhet: BSS in Sociology, GPA 3.35/4.00 (2020 to 2026)
+- SUST, Sylhet: BSS in Sociology, GPA 3.36/4.00 (2020 to 2026)
 - Viqarunnisa Noon: HSC, GPA 5.0 (2020)
 - Govt. Model Girls: SSC, GPA 4.89 (2018)
 
