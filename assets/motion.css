@@ -1,0 +1,35 @@
+/* Motion layer shared by every page. Recipes adapted from transitions.dev
+   (page side-by-side, texts reveal). Movement only with prefers-reduced-motion: no-preference. */
+:root { --m-ease-out: cubic-bezier(0.22, 1, 0.36, 1); }
+
+@keyframes m-page-out { to { opacity: 0; } }
+@keyframes m-rise { from { opacity: 0; translate: 0 14px; filter: blur(4px); } }
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Page to page: the old page fades, the new one settles in (both pages link this file) */
+  @view-transition { navigation: auto; }
+  ::view-transition-old(root) { animation: m-page-out 200ms ease both; }
+  ::view-transition-new(root) { animation: m-rise 350ms var(--m-ease-out) both; }
+
+  /* .m-rise: children land one after another on load */
+  .m-rise > * { animation: m-rise 650ms var(--m-ease-out) backwards; }
+  .m-rise > :nth-child(2) { animation-delay: 60ms; }
+  .m-rise > :nth-child(3) { animation-delay: 120ms; }
+  .m-rise > :nth-child(4) { animation-delay: 180ms; }
+  .m-rise > :nth-child(n + 5) { animation-delay: 240ms; }
+
+  /* Existing .reveal blocks rise out of a soft blur instead of a plain fade */
+  .reveal:not(.in) { filter: blur(4px); }
+  .reveal {
+    transition: opacity 700ms var(--m-ease-out), transform 800ms var(--m-ease-out), filter 700ms var(--m-ease-out);
+  }
+
+  /* .m-reveal: a block fades up as it scrolls into view (scroll-driven, no JS) */
+  @supports (animation-timeline: view()) {
+    .m-reveal {
+      animation: m-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 50%;
+    }
+  }
+}
